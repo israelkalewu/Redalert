@@ -1,0 +1,4 @@
+- lib/main.dart : le code principal de RED ALERT.
+- pubspec.yaml : les dépendances Flutter.
+- .github/workflows/build.yml : le système de compilation automatique Android.
+- tools/patch_android.py : la configuration des autorisations Android.
